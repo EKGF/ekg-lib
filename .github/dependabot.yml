@@ -4,10 +4,9 @@ updates:
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "sunday"
-      time: "22:00"
-      timezone: "UTC"
+      interval: cron
+      cronjob: "28 5 * * *"
+      timezone: Etc/UTC
     open-pull-requests-limit: 10
     groups:
       # Group all updates into a single PR
@@ -26,10 +25,9 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "sunday"
-      time: "22:00"
-      timezone: "UTC"
+      interval: cron
+      cronjob: "28 5 * * *"
+      timezone: Etc/UTC
     open-pull-requests-limit: 10
     groups:
       # Group all updates into a single PR
@@ -48,10 +46,9 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "sunday"
-      time: "22:00"
-      timezone: "UTC"
+      interval: cron
+      cronjob: "28 5 * * *"
+      timezone: Etc/UTC
     groups:
       # Group all updates into a single PR
       all-dependencies:
