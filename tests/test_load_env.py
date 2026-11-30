@@ -1,4 +1,3 @@
-import os
 from unittest.mock import MagicMock, patch
 
 from ekg_lib.main import load_env
